@@ -67,8 +67,8 @@
       "rank": "8",
       "name": "intel/intel-one-mono",
       "url": "https://github.com/intel/intel-one-mono",
-      "stars": "10.7k",
-      "growth": "🔺427",
+      "stars": "11.1k",
+      "growth": "🔺365",
       "description": "Intel One Mono font repository",
       "description_cn": "Intel One Mono font repository"
     },
@@ -96,182 +96,182 @@
       "rank": "1",
       "name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars": "29.6k",
-      "growth": "🔺23790",
+      "stars": "32.6k",
+      "growth": "🔺9957",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "description_cn": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
     },
     {
       "rank": "2",
-      "name": "ItsNotRexed/Leonida",
-      "url": "https://github.com/ItsNotRexed/Leonida",
-      "stars": "28.2k",
-      "growth": "🔺23717",
-      "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
-      "description_cn": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6"
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": "10.1k",
+      "growth": "🔺6829",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell."
     },
     {
       "rank": "3",
-      "name": "facebook/astryx",
-      "url": "https://github.com/facebook/astryx",
-      "stars": "31.7k",
-      "growth": "🔺17885",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "description_cn": "An open source design system that's fully customizable and agent ready"
-    },
-    {
-      "rank": "4",
       "name": "heydamir/unslop",
       "url": "https://github.com/heydamir/unslop",
-      "stars": "19.7k",
-      "growth": "🔺13713",
+      "stars": "22.2k",
+      "growth": "🔺6209",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "description_cn": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface"
     },
     {
-      "rank": "5",
-      "name": "dream-num/univer",
-      "url": "https://github.com/dream-num/univer",
-      "stars": "31.4k",
-      "growth": "🔺8254",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "description_cn": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core."
-    },
-    {
-      "rank": "6",
-      "name": "deepseek-ai/dsh-superagent-prototype",
-      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-      "stars": "24.4k",
-      "growth": "🔺7950",
-      "description": "Towards a More Autonomous Agent System",
-      "description_cn": "Towards a More Autonomous Agent System"
-    },
-    {
-      "rank": "7",
-      "name": "huamidev/GestaltX",
-      "url": "https://github.com/huamidev/GestaltX",
-      "stars": "8.9k",
-      "growth": "🔺4210",
-      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-      "description_cn": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups."
-    },
-    {
-      "rank": "8",
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "stars": "7.3k",
-      "growth": "🔺4011",
-      "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
-      "description_cn": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java."
-    },
-    {
-      "rank": "9",
+      "rank": "4",
       "name": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "stars": "14.3k",
-      "growth": "🔺3982",
-      "description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
-      "description_cn": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing."
+      "stars": "16.8k",
+      "growth": "🔺5717",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "description_cn": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
     },
     {
-      "rank": "10",
-      "name": "Minireel/HGhub",
-      "url": "https://github.com/Minireel/HGhub",
-      "stars": "11.6k",
-      "growth": "🔺3350",
-      "description": "Plug-in media player",
-      "description_cn": "Plug-in media player"
-    },
-    {
-      "rank": "11",
-      "name": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "stars": "13.3k",
-      "growth": "🔺3286",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "description_cn": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
-    },
-    {
-      "rank": "12",
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "stars": "18.7k",
-      "growth": "🔺2720",
-      "description": "Cursor plugin specification and official plugins",
-      "description_cn": "Cursor plugin specification and official plugins"
-    },
-    {
-      "rank": "13",
-      "name": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym",
-      "stars": "23.6k",
-      "growth": "🔺2691",
-      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-      "description_cn": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone."
-    },
-    {
-      "rank": "14",
+      "rank": "5",
       "name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "stars": "11.3k",
-      "growth": "🔺2683",
+      "stars": "13.2k",
+      "growth": "🔺4390",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_cn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
     },
     {
+      "rank": "6",
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "stars": "8.4k",
+      "growth": "🔺3366",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+    },
+    {
+      "rank": "7",
+      "name": "facebook/astryx",
+      "url": "https://github.com/facebook/astryx",
+      "stars": "33.3k",
+      "growth": "🔺2791",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "description_cn": "An open source design system that's fully customizable and agent ready"
+    },
+    {
+      "rank": "8",
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "stars": "5.5k",
+      "growth": "🔺2710",
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "description_cn": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
+    },
+    {
+      "rank": "9",
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars": "19.7k",
+      "growth": "🔺2247",
+      "description": "Cursor plugin specification and official plugins",
+      "description_cn": "Cursor plugin specification and official plugins"
+    },
+    {
+      "rank": "10",
+      "name": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "stars": "13.2k",
+      "growth": "🔺2031",
+      "description": "An attempt at running GTA VI on PC",
+      "description_cn": "An attempt at running GTA VI on PC"
+    },
+    {
+      "rank": "11",
+      "name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "stars": "9.4k",
+      "growth": "🔺2021",
+      "description": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
+      "description_cn": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊"
+    },
+    {
+      "rank": "12",
+      "name": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "stars": "31.9k",
+      "growth": "🔺1532",
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "description_cn": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core."
+    },
+    {
+      "rank": "13",
+      "name": "baidu/Unlimited-OCR",
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "stars": "32.8k",
+      "growth": "🔺1500",
+      "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+      "description_cn": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing."
+    },
+    {
+      "rank": "14",
+      "name": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "stars": "24.2k",
+      "growth": "🔺1318",
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "description_cn": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone."
+    },
+    {
       "rank": "15",
-      "name": "deepseek-ai/chat-demo",
-      "url": "https://github.com/deepseek-ai/chat-demo",
-      "stars": "5.3k",
-      "growth": "🔺2443",
-      "description": "Chat Demo",
-      "description_cn": "Chat Demo"
+      "name": "vorssaint/vorssaint-utils",
+      "url": "https://github.com/vorssaint/vorssaint-utils",
+      "stars": "36.5k",
+      "growth": "🔺1194",
+      "description": "Free and open-source macOS menu bar toolkit.",
+      "description_cn": "Free and open-source macOS menu bar toolkit."
     },
     {
       "rank": "16",
-      "name": "JenkinWoo/sheeridVerify",
-      "url": "https://github.com/JenkinWoo/sheeridVerify",
-      "stars": "4.2k",
-      "growth": "🔺2218",
-      "description": "No description available.",
-      "description_cn": ""
+      "name": "wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "stars": "29.4k",
+      "growth": "🔺1126",
+      "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+      "description_cn": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects."
     },
     {
       "rank": "17",
-      "name": "wheresryan22/anatomy",
-      "url": "https://github.com/wheresryan22/anatomy",
-      "stars": "28.9k",
-      "growth": "🔺2167",
-      "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "description_cn": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects."
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "stars": "4.2k",
+      "growth": "🔺1114",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+      "description_cn": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same."
     },
     {
       "rank": "18",
       "name": "patch-gg/pixelfx",
       "url": "https://github.com/patch-gg/pixelfx",
-      "stars": "8.9k",
-      "growth": "🔺1920",
+      "stars": "9.4k",
+      "growth": "🔺1110",
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
       "description_cn": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."
     },
     {
       "rank": "19",
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "stars": "6.6k",
-      "growth": "🔺1896",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+      "name": "Anil-matcha/Open-Generative-AI",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+      "stars": "36.4k",
+      "growth": "🔺1019",
+      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "description_cn": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed."
     },
     {
       "rank": "20",
-      "name": "KKKKhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "stars": "6.4k",
-      "growth": "🔺1864",
-      "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "description_cn": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
+      "name": "guillaumemeyer/watermarks-remover",
+      "url": "https://github.com/guillaumemeyer/watermarks-remover",
+      "stars": "28.8k",
+      "growth": "🔺1005",
+      "description": "A privacy-first app that strips AI watermarks from content you own.",
+      "description_cn": "A privacy-first app that strips AI watermarks from content you own."
     }
   ],
-  "updated_at": "2026-11-29T23:48:51.604888"
+  "updated_at": "2026-11-30T07:06:02.651193"
 }
