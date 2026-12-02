@@ -4,91 +4,91 @@
       "rank": "1",
       "name": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "stars": "5.5k",
-      "growth": "🔺1679",
+      "stars": "8k",
+      "growth": "🔺2591",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
       "description_cn": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
     },
     {
       "rank": "2",
-      "name": "Marvisak/VIctory",
-      "url": "https://github.com/Marvisak/VIctory",
-      "stars": "13.2k",
-      "growth": "🔺759",
-      "description": "An attempt at running GTA VI on PC",
-      "description_cn": "An attempt at running GTA VI on PC"
-    },
-    {
-      "rank": "3",
-      "name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "stars": "16.8k",
-      "growth": "🔺756",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "description_cn": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-    },
-    {
-      "rank": "4",
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "stars": "8.4k",
-      "growth": "🔺632",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
-    },
-    {
-      "rank": "5",
       "name": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "stars": "10.1k",
-      "growth": "🔺567",
+      "stars": "12.6k",
+      "growth": "🔺2439",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
       "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell."
     },
     {
+      "rank": "3",
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "stars": "4.5k",
+      "growth": "🔺2362",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "description_cn": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
+    },
+    {
+      "rank": "4",
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": "4.5k",
+      "growth": "🔺2290",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description_cn": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+    },
+    {
+      "rank": "5",
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "stars": "15.2k",
+      "growth": "🔺1985",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "description_cn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+    },
+    {
       "rank": "6",
-      "name": "superdesigndev/treg",
-      "url": "https://github.com/superdesigndev/treg",
-      "stars": "9.5k",
-      "growth": "🔺557",
-      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-      "description_cn": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn"
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "stars": "10.4k",
+      "growth": "🔺1915",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
       "rank": "7",
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "stars": "8.9k",
-      "growth": "🔺463",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "description_cn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "stars": "4.5k",
+      "growth": "🔺1872",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "description_cn": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
     },
     {
       "rank": "8",
-      "name": "intel/intel-one-mono",
-      "url": "https://github.com/intel/intel-one-mono",
-      "stars": "11.1k",
-      "growth": "🔺365",
-      "description": "Intel One Mono font repository",
-      "description_cn": "Intel One Mono font repository"
+      "name": "ubiquitarianism/leonida",
+      "url": "https://github.com/ubiquitarianism/leonida",
+      "stars": "4.2k",
+      "growth": "🔺1694",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "description_cn": "A continuation of Leonida, the Xbox > PC port interface for GTA VI"
     },
     {
       "rank": "9",
-      "name": "AFK-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "stars": "4.2k",
-      "growth": "🔺342",
-      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "description_cn": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)"
+      "name": "tailscale/tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "stars": "11.3k",
+      "growth": "🔺1111",
+      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "description_cn": "like netcat, but over Tailscale's data plane, without Tailscale's control plane"
     },
     {
       "rank": "10",
-      "name": "xcl-dev/xcl",
-      "url": "https://github.com/xcl-dev/xcl",
-      "stars": "8.6k",
-      "growth": "🔺312",
-      "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-      "description_cn": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL"
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "stars": "5.3k",
+      "growth": "🔺1091",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "description_cn": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R."
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "A privacy-first app that strips AI watermarks from content you own."
     }
   ],
-  "updated_at": "2026-12-01T10:28:43.888485"
+  "updated_at": "2026-12-02T10:25:13.523420"
 }
