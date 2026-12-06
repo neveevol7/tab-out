@@ -80,6 +80,182 @@
     "title_cn": "Claude Managed Agents 的内置内存"
   },
   {
+    "url": "https://x.com/rauchg/status/2129406860239520128",
+    "type": "x",
+    "name": "Guillermo Rauch",
+    "title": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+    "title_cn": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+    "date": "2026-12-06T02:45:32.000Z"
+  },
+  {
+    "url": "https://x.com/garrytan/status/2129401771231785389",
+    "type": "x",
+    "name": "Garry Tan",
+    "title": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+    "title_cn": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+    "date": "2026-12-06T02:25:19.000Z"
+  },
+  {
+    "url": "https://x.com/garrytan/status/2129401196611793354",
+    "type": "x",
+    "name": "Garry Tan",
+    "title": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+    "title_cn": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+    "date": "2026-12-06T02:23:02.000Z"
+  },
+  {
+    "url": "https://x.com/rauchg/status/2129391942257746216",
+    "type": "x",
+    "name": "Guillermo Rauch",
+    "title": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+    "title_cn": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+    "date": "2026-12-06T01:46:15.000Z"
+  },
+  {
+    "url": "https://x.com/joshwoodward/status/2129386299610267982",
+    "type": "x",
+    "name": "Josh Woodward",
+    "title": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+    "title_cn": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+    "date": "2026-12-06T01:23:50.000Z"
+  },
+  {
+    "url": "https://x.com/amasad/status/2129380162903130561",
+    "type": "x",
+    "name": "Amjad Masad",
+    "title": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+    "title_cn": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+    "date": "2026-12-06T00:59:27.000Z"
+  },
+  {
+    "url": "https://x.com/rauchg/status/2129347953827668189",
+    "type": "x",
+    "name": "Guillermo Rauch",
+    "title": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+    "title_cn": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+    "date": "2026-12-05T22:51:28.000Z"
+  },
+  {
+    "url": "https://x.com/nikunj/status/2129344905403412983",
+    "type": "x",
+    "name": "Nikunj Kothari",
+    "title": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+    "title_cn": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+    "date": "2026-12-05T22:39:21.000Z"
+  },
+  {
+    "url": "https://x.com/steipete/status/2129344796506657146",
+    "type": "x",
+    "name": "Peter Steinberger",
+    "title": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+    "title_cn": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+    "date": "2026-12-05T22:38:55.000Z"
+  },
+  {
+    "url": "https://x.com/mattturck/status/2129334177736904812",
+    "type": "x",
+    "name": "Matt Turck",
+    "title": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+    "title_cn": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+    "date": "2026-12-05T21:56:43.000Z"
+  },
+  {
+    "url": "https://x.com/steipete/status/2129332031926800569",
+    "type": "x",
+    "name": "Peter Steinberger",
+    "title": "/r/dot/claw,grokbot or whatever you use these days.",
+    "title_cn": "/r/dot/claw,grokbot or whatever you use these days.",
+    "date": "2026-12-05T21:48:12.000Z"
+  },
+  {
+    "url": "https://x.com/steipete/status/2129331569391550546",
+    "type": "x",
+    "name": "Peter Steinberger",
+    "title": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+    "title_cn": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+    "date": "2026-12-05T21:46:21.000Z"
+  },
+  {
+    "url": "https://x.com/sama/status/2129317661616337322",
+    "type": "x",
+    "name": "Sam Altman",
+    "title": "The little dot that could: https://t.co/7HH3cayq3f",
+    "title_cn": "The little dot that could: https://t.co/7HH3cayq3f",
+    "date": "2026-12-05T20:51:05.000Z"
+  },
+  {
+    "url": "https://x.com/nikunj/status/2129290781945213287",
+    "type": "x",
+    "name": "Nikunj Kothari",
+    "title": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+    "title_cn": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+    "date": "2026-12-05T19:04:17.000Z"
+  },
+  {
+    "url": "https://x.com/sama/status/2129287327281508447",
+    "type": "x",
+    "name": "Sam Altman",
+    "title": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+    "title_cn": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+    "date": "2026-12-05T18:50:33.000Z"
+  },
+  {
+    "url": "https://x.com/sama/status/2129286759980941733",
+    "type": "x",
+    "name": "Sam Altman",
+    "title": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+    "title_cn": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+    "date": "2026-12-05T18:48:18.000Z"
+  },
+  {
+    "url": "https://x.com/petergyang/status/2129282978430001171",
+    "type": "x",
+    "name": "Peter Yang",
+    "title": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+    "title_cn": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+    "date": "2026-12-05T18:33:16.000Z"
+  },
+  {
+    "url": "https://x.com/mattturck/status/2129257899452948713",
+    "type": "x",
+    "name": "Matt Turck",
+    "title": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+    "title_cn": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+    "date": "2026-12-05T16:53:37.000Z"
+  },
+  {
+    "url": "https://x.com/AmandaAskell/status/2129255966562722047",
+    "type": "x",
+    "name": "Amanda Askell",
+    "title": "I've been heads down for a bit, what did I miss?",
+    "title_cn": "I've been heads down for a bit, what did I miss?",
+    "date": "2026-12-05T16:45:56.000Z"
+  },
+  {
+    "url": "https://x.com/petergyang/status/2129229507030831527",
+    "type": "x",
+    "name": "Peter Yang",
+    "title": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+    "title_cn": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+    "date": "2026-12-05T15:00:48.000Z"
+  },
+  {
+    "url": "https://x.com/adityaag/status/2129159307354931521",
+    "type": "x",
+    "name": "Aditya Agarwal",
+    "title": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+    "title_cn": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+    "date": "2026-12-05T10:21:51.000Z"
+  },
+  {
+    "url": "https://x.com/petergyang/status/2129102952338260449",
+    "type": "x",
+    "name": "Peter Yang",
+    "title": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
+    "title_cn": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
+    "date": "2026-12-05T06:37:55.000Z"
+  },
+  {
     "url": "https://x.com/petergyang/status/2129099347719782838",
     "type": "x",
     "name": "Peter Yang",
