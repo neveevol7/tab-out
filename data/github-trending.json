@@ -4,35 +4,35 @@
       "rank": "1",
       "name": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
-      "stars": "11.6k",
-      "growth": "🔺2802",
+      "stars": "13.8k",
+      "growth": "🔺2219",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "description_cn": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
     },
     {
       "rank": "2",
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "stars": "12.9k",
-      "growth": "🔺1334",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "description_cn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": "15.5k",
+      "growth": "🔺1767",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_cn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     },
     {
       "rank": "3",
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "stars": "13.8k",
-      "growth": "🔺1230",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "description_cn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars": "14.5k",
+      "growth": "🔺1661",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_cn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
     },
     {
       "rank": "4",
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": "3.5k",
-      "growth": "🔺1195",
+      "stars": "4.5k",
+      "growth": "🔺1003",
       "description": "Game-Anything: Play Games. Learn Anything",
       "description_cn": "Game-Anything: Play Games. Learn Anything"
     },
@@ -40,55 +40,55 @@
       "rank": "5",
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": "5.7k",
-      "growth": "🔺719",
+      "stars": "6.4k",
+      "growth": "🔺755",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "description_cn": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "rank": "6",
-      "name": "JenkinWoo/sheeridVerify",
-      "url": "https://github.com/JenkinWoo/sheeridVerify",
-      "stars": "5.7k",
-      "growth": "🔺616",
-      "description": "No description available.",
-      "description_cn": ""
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": "3.5k",
+      "growth": "🔺345",
+      "description": "MCP Filesystem Tools",
+      "description_cn": "MCP Filesystem Tools"
     },
     {
       "rank": "7",
       "name": "kunkundi/crossdesk",
       "url": "https://github.com/kunkundi/crossdesk",
-      "stars": "12.7k",
-      "growth": "🔺370",
+      "stars": "13.1k",
+      "growth": "🔺327",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
       "rank": "8",
-      "name": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "stars": "3.2k",
-      "growth": "🔺273",
-      "description": "MCP Filesystem Tools",
-      "description_cn": "MCP Filesystem Tools"
+      "name": "xiaoyang111222/cn-math-taxonomy",
+      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+      "stars": "10.5k",
+      "growth": "🔺283",
+      "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
+      "description_cn": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。"
     },
     {
       "rank": "9",
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "stars": "3.2k",
-      "growth": "🔺222",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "description_cn": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "stars": "2.6k",
+      "growth": "🔺274",
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "10",
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "stars": "6.2k",
-      "growth": "🔺217",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "description_cn": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "stars": "3.4k",
+      "growth": "🔺243",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "description_cn": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation."
     }
   ],
-  "updated_at": "2026-12-09T17:43:25.286830"
+  "updated_at": "2026-12-10T07:26:05.016690"
 }
