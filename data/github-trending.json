@@ -2,28 +2,28 @@
   "daily": [
     {
       "rank": "1",
-      "name": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "stars": "13.8k",
-      "growth": "🔺2219",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "description_cn": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": "17.2k",
+      "growth": "🔺1696",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_cn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     },
     {
       "rank": "2",
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
       "stars": "15.5k",
-      "growth": "🔺1767",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "description_cn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+      "growth": "🔺1646",
+      "description": "Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp — open issues and PRs there.",
+      "description_cn": "Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp — open issues and PRs there."
     },
     {
       "rank": "3",
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "stars": "14.5k",
-      "growth": "🔺1661",
+      "stars": "16.2k",
+      "growth": "🔺1645",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_cn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
     },
@@ -31,64 +31,64 @@
       "rank": "4",
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": "4.5k",
-      "growth": "🔺1003",
+      "stars": "5.7k",
+      "growth": "🔺1224",
       "description": "Game-Anything: Play Games. Learn Anything",
       "description_cn": "Game-Anything: Play Games. Learn Anything"
     },
     {
       "rank": "5",
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "stars": "6.4k",
-      "growth": "🔺755",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "description_cn": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "stars": "4.2k",
+      "growth": "🔺672",
+      "description": "Curated list of awesome Claude trading resources.",
+      "description_cn": "Curated list of awesome Claude trading resources."
     },
     {
       "rank": "6",
-      "name": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "stars": "3.5k",
-      "growth": "🔺345",
-      "description": "MCP Filesystem Tools",
-      "description_cn": "MCP Filesystem Tools"
-    },
-    {
-      "rank": "7",
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "stars": "13.1k",
-      "growth": "🔺327",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
-    },
-    {
-      "rank": "8",
-      "name": "xiaoyang111222/cn-math-taxonomy",
-      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
-      "stars": "10.5k",
-      "growth": "🔺283",
-      "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
-      "description_cn": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。"
-    },
-    {
-      "rank": "9",
-      "name": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "stars": "2.6k",
-      "growth": "🔺274",
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "stars": "2.9k",
+      "growth": "🔺526",
       "description": "No description available.",
       "description_cn": ""
     },
     {
+      "rank": "7",
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": "6.9k",
+      "growth": "🔺470",
+      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "description_cn": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental."
+    },
+    {
+      "rank": "8",
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": "15.9k",
+      "growth": "🔺263",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
+    },
+    {
+      "rank": "9",
+      "name": "xiaoyang111222/cn-math-taxonomy",
+      "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+      "stars": "10.8k",
+      "growth": "🔺236",
+      "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
+      "description_cn": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。"
+    },
+    {
       "rank": "10",
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "stars": "3.4k",
-      "growth": "🔺243",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "description_cn": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "stars": "13.3k",
+      "growth": "🔺234",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation."
     }
   ],
-  "updated_at": "2026-12-10T07:26:05.016690"
+  "updated_at": "2026-12-11T01:15:58.592657"
 }
