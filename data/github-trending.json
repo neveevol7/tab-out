@@ -29,15 +29,6 @@
     },
     {
       "rank": "4",
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "stars": "18.3k",
-      "growth": "🔺829",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "description_cn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
-    },
-    {
-      "rank": "5",
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "stars": "5.7k",
@@ -46,7 +37,7 @@
       "description_cn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
     },
     {
-      "rank": "6",
+      "rank": "5",
       "name": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
       "stars": "16.4k",
@@ -55,7 +46,7 @@
       "description_cn": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
     },
     {
-      "rank": "7",
+      "rank": "6",
       "name": "QwenLM/Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "stars": "2.9k",
@@ -64,7 +55,7 @@
       "description_cn": ""
     },
     {
-      "rank": "8",
+      "rank": "7",
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "stars": "3.6k",
@@ -73,7 +64,7 @@
       "description_cn": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
     },
     {
-      "rank": "9",
+      "rank": "8",
       "name": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "stars": "2.9k",
@@ -82,196 +73,205 @@
       "description_cn": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
     },
     {
-      "rank": "10",
+      "rank": "9",
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "stars": "6.5k",
       "growth": "🔺259",
       "description": "Game-Anything: Play Games. Learn Anything",
       "description_cn": "Game-Anything: Play Games. Learn Anything"
+    },
+    {
+      "rank": "10",
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "stars": "8.2k",
+      "growth": "🔺233",
+      "description": "---",
+      "description_cn": "---"
     }
   ],
   "weekly": [
     {
       "rank": "1",
-      "name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars": "38.8k",
-      "growth": "🔺6925",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "description_cn": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "stars": "16.4k",
+      "growth": "🔺10863",
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "description_cn": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
     },
     {
       "rank": "2",
-      "name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "stars": "22.3k",
-      "growth": "🔺6237",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "description_cn": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": "19.2k",
+      "growth": "🔺9815",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_cn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     },
     {
       "rank": "3",
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": "9.9k",
+      "growth": "🔺5180",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "Open an app. You're in iOS."
+    },
+    {
+      "rank": "4",
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": "23.8k",
+      "growth": "🔺4398",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_cn": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+    },
+    {
+      "rank": "5",
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": "6.5k",
+      "growth": "🔺4160",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "description_cn": "Game-Anything: Play Games. Learn Anything"
+    },
+    {
+      "rank": "6",
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": "7.2k",
+      "growth": "🔺3554",
+      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "description_cn": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental."
+    },
+    {
+      "rank": "7",
       "name": "heydamir/unslop",
       "url": "https://github.com/heydamir/unslop",
-      "stars": "26.5k",
-      "growth": "🔺4824",
+      "stars": "29.5k",
+      "growth": "🔺2967",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "description_cn": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface"
     },
     {
-      "rank": "4",
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "stars": "14.3k",
-      "growth": "🔺4803",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
-    },
-    {
-      "rank": "5",
-      "name": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "stars": "8.5k",
-      "growth": "🔺4763",
-      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "description_cn": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."
-    },
-    {
-      "rank": "6",
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "stars": "9.4k",
-      "growth": "🔺4552",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "description_cn": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
-    },
-    {
-      "rank": "7",
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "stars": "11.8k",
-      "growth": "🔺4025",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
-    },
-    {
       "rank": "8",
-      "name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": "6k",
-      "growth": "🔺3867",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "description_cn": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload)."
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": "37.7k",
+      "growth": "🔺2853",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_cn": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
     },
     {
       "rank": "9",
-      "name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "stars": "16.7k",
-      "growth": "🔺3762",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "description_cn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
-    },
-    {
-      "rank": "10",
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "stars": "5.6k",
-      "growth": "🔺3428",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "description_cn": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
-    },
-    {
-      "rank": "11",
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": "6.9k",
-      "growth": "🔺2975",
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "stars": "23.3k",
+      "growth": "🔺2605",
       "description": "No description available.",
       "description_cn": ""
     },
     {
-      "rank": "12",
-      "name": "CloakHQ/CloakBrowser",
-      "url": "https://github.com/CloakHQ/CloakBrowser",
-      "stars": "35.5k",
-      "growth": "🔺2403",
-      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-      "description_cn": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed."
+      "rank": "10",
+      "name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "stars": "5.4k",
+      "growth": "🔺2006",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "description_cn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
     },
     {
-      "rank": "13",
+      "rank": "11",
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "stars": "13.6k",
+      "growth": "🔺1790",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+    },
+    {
+      "rank": "12",
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars": "21.9k",
-      "growth": "🔺2359",
+      "stars": "23.6k",
+      "growth": "🔺1750",
       "description": "Cursor plugin specification and official plugins",
       "description_cn": "Cursor plugin specification and official plugins"
     },
     {
+      "rank": "13",
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars": "23.9k",
+      "growth": "🔺1628",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "description_cn": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+    },
+    {
       "rank": "14",
-      "name": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "stars": "4.9k",
-      "growth": "🔺2319",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "description_cn": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "stars": "4k",
+      "growth": "🔺1437",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "description_cn": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     },
     {
       "rank": "15",
-      "name": "patch-gg/pixelfx",
-      "url": "https://github.com/patch-gg/pixelfx",
-      "stars": "11.3k",
-      "growth": "🔺2102",
-      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "description_cn": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": "3.9k",
+      "growth": "🔺1325",
+      "description": "MCP Filesystem Tools",
+      "description_cn": "MCP Filesystem Tools"
     },
     {
       "rank": "16",
-      "name": "facebook/astryx",
-      "url": "https://github.com/facebook/astryx",
-      "stars": "35k",
-      "growth": "🔺1955",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "description_cn": "An open source design system that's fully customizable and agent ready"
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "stars": "8.2k",
+      "growth": "🔺1299",
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "17",
-      "name": "tailscale/tailcat",
-      "url": "https://github.com/tailscale/tailcat",
-      "stars": "12.1k",
-      "growth": "🔺1939",
-      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-      "description_cn": "like netcat, but over Tailscale's data plane, without Tailscale's control plane"
+      "name": "JenkinWoo/sheeridVerify",
+      "url": "https://github.com/JenkinWoo/sheeridVerify",
+      "stars": "6.2k",
+      "growth": "🔺1251",
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "18",
-      "name": "citrolabs/ego-lite",
-      "url": "https://github.com/citrolabs/ego-lite",
-      "stars": "26.4k",
-      "growth": "🔺1875",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-      "description_cn": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
+      "name": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "stars": "35.6k",
+      "growth": "🔺1241",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "description_cn": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation."
     },
     {
       "rank": "19",
-      "name": "AFK-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "stars": "5.7k",
-      "growth": "🔺1826",
-      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "description_cn": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)"
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "stars": "17.9k",
+      "growth": "🔺1208",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "description_cn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
     },
     {
       "rank": "20",
-      "name": "ahujasid/mcp-for-blender",
-      "url": "https://github.com/ahujasid/mcp-for-blender",
-      "stars": "37.4k",
-      "growth": "🔺1622",
-      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "description_cn": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation."
+      "name": "citrolabs/ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "stars": "27.6k",
+      "growth": "🔺1201",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "description_cn": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
     }
   ],
-  "updated_at": "2026-12-13T15:43:20.113611"
+  "updated_at": "2026-12-14T06:10:52.437886"
 }
