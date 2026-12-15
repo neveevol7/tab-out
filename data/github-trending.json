@@ -2,93 +2,93 @@
   "daily": [
     {
       "rank": "1",
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "stars": "9.9k",
-      "growth": "🔺2124",
-      "description": "Open an app. You're in iOS.",
-      "description_cn": "Open an app. You're in iOS."
-    },
-    {
-      "rank": "2",
       "name": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "stars": "5.4k",
-      "growth": "🔺2006",
+      "stars": "9.7k",
+      "growth": "🔺4335",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "description_cn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
     },
     {
+      "rank": "2",
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": "12.9k",
+      "growth": "🔺2994",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "Open an app. You're in iOS."
+    },
+    {
       "rank": "3",
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "stars": "19.2k",
-      "growth": "🔺901",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "description_cn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars": "7.5k",
+      "growth": "🔺2060",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
     },
     {
       "rank": "4",
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "stars": "8.1k",
+      "growth": "🔺965",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "description_cn": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload)."
+    },
+    {
+      "rank": "5",
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": "5.7k",
-      "growth": "🔺792",
+      "stars": "6.6k",
+      "growth": "🔺948",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "description_cn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
     },
     {
-      "rank": "5",
-      "name": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "stars": "16.4k",
-      "growth": "🔺416",
-      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-      "description_cn": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
-    },
-    {
       "rank": "6",
-      "name": "QwenLM/Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "stars": "2.9k",
-      "growth": "🔺288",
-      "description": "No description available.",
-      "description_cn": ""
-    },
-    {
-      "rank": "7",
-      "name": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "stars": "3.6k",
-      "growth": "🔺268",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "description_cn": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
-    },
-    {
-      "rank": "8",
-      "name": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": "2.9k",
-      "growth": "🔺262",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "description_cn": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
-    },
-    {
-      "rank": "9",
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": "6.5k",
-      "growth": "🔺259",
+      "stars": "7.3k",
+      "growth": "🔺883",
       "description": "Game-Anything: Play Games. Learn Anything",
       "description_cn": "Game-Anything: Play Games. Learn Anything"
     },
     {
-      "rank": "10",
+      "rank": "7",
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "stars": "16.9k",
+      "growth": "🔺502",
+      "description": "LarpCity main repository.",
+      "description_cn": "LarpCity main repository."
+    },
+    {
+      "rank": "8",
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "stars": "3.3k",
+      "growth": "🔺470",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "description_cn": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+    },
+    {
+      "rank": "9",
       "name": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": "8.2k",
-      "growth": "🔺233",
-      "description": "---",
-      "description_cn": "---"
+      "stars": "8.7k",
+      "growth": "🔺462",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "description_cn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility"
+    },
+    {
+      "rank": "10",
+      "name": "p1ngul1n0/blackbird",
+      "url": "https://github.com/p1ngul1n0/blackbird",
+      "stars": "11.2k",
+      "growth": "🔺439",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "description_cn": "An OSINT tool to search for accounts by username and email in social networks."
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
     }
   ],
-  "updated_at": "2026-12-14T06:10:52.437886"
+  "updated_at": "2026-12-15T04:41:50.509134"
 }
