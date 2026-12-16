@@ -4,91 +4,91 @@
       "rank": "1",
       "name": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "stars": "9.7k",
-      "growth": "🔺4335",
+      "stars": "11.2k",
+      "growth": "🔺1535",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "description_cn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
     },
     {
       "rank": "2",
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "stars": "12.9k",
-      "growth": "🔺2994",
-      "description": "Open an app. You're in iOS.",
-      "description_cn": "Open an app. You're in iOS."
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars": "9k",
+      "growth": "🔺1497",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
     },
     {
       "rank": "3",
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": "7.5k",
-      "growth": "🔺2060",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": "13.9k",
+      "growth": "🔺1003",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "Open an app. You're in iOS."
     },
     {
       "rank": "4",
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": "8.1k",
-      "growth": "🔺965",
+      "stars": "8.5k",
+      "growth": "🔺427",
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "description_cn": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload)."
     },
     {
       "rank": "5",
-      "name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": "6.6k",
-      "growth": "🔺948",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "description_cn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-    },
-    {
-      "rank": "6",
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": "7.3k",
-      "growth": "🔺883",
+      "stars": "7.7k",
+      "growth": "🔺379",
       "description": "Game-Anything: Play Games. Learn Anything",
       "description_cn": "Game-Anything: Play Games. Learn Anything"
     },
     {
+      "rank": "6",
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": "7k",
+      "growth": "🔺349",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "description_cn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+    },
+    {
       "rank": "7",
-      "name": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "stars": "16.9k",
-      "growth": "🔺502",
-      "description": "LarpCity main repository.",
-      "description_cn": "LarpCity main repository."
+      "name": "Eglantine-Community/Eglantine",
+      "url": "https://github.com/Eglantine-Community/Eglantine",
+      "stars": "6.8k",
+      "growth": "🔺171",
+      "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
+      "description_cn": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS."
     },
     {
       "rank": "8",
-      "name": "anshpay/simbox",
-      "url": "https://github.com/anshpay/simbox",
-      "stars": "3.3k",
-      "growth": "🔺470",
-      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-      "description_cn": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": "16.9k",
+      "growth": "🔺169",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
     },
     {
       "rank": "9",
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": "8.7k",
-      "growth": "🔺462",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "description_cn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility"
+      "name": "3441293738/creatorhub",
+      "url": "https://github.com/3441293738/creatorhub",
+      "stars": "5.2k",
+      "growth": "🔺149",
+      "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio",
+      "description_cn": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio"
     },
     {
       "rank": "10",
-      "name": "p1ngul1n0/blackbird",
-      "url": "https://github.com/p1ngul1n0/blackbird",
-      "stars": "11.2k",
-      "growth": "🔺439",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "description_cn": "An OSINT tool to search for accounts by username and email in social networks."
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "stars": "14.1k",
+      "growth": "🔺144",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "description_cn": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
     }
   ],
-  "updated_at": "2026-12-15T04:41:50.509134"
+  "updated_at": "2026-12-16T02:02:45.141405"
 }
