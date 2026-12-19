@@ -4,26 +4,26 @@
       "rank": "1",
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": "4.6k",
-      "growth": "🔺1834",
+      "stars": "5.6k",
+      "growth": "🔺976",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
       "rank": "2",
-      "name": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "stars": "13.2k",
-      "growth": "🔺871",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "description_cn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": "3.1k",
+      "growth": "🔺909",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
+      "description_cn": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS."
     },
     {
       "rank": "3",
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": "3.7k",
-      "growth": "🔺834",
+      "stars": "4.6k",
+      "growth": "🔺885",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
     },
@@ -31,64 +31,64 @@
       "rank": "4",
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "stars": "15.4k",
-      "growth": "🔺719",
+      "stars": "16.2k",
+      "growth": "🔺758",
       "description": "Open an app. You're in iOS.",
       "description_cn": "Open an app. You're in iOS."
     },
     {
       "rank": "5",
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": "10.4k",
-      "growth": "🔺402",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-    },
-    {
-      "rank": "6",
-      "name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "stars": "11.1k",
-      "growth": "🔺318",
-      "description": "No description available.",
-      "description_cn": ""
-    },
-    {
-      "rank": "7",
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": "7.4k",
-      "growth": "🔺213",
+      "stars": "7.9k",
+      "growth": "🔺544",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "description_cn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
     },
     {
+      "rank": "6",
+      "name": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "stars": "16.3k",
+      "growth": "🔺385",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "description_cn": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+    },
+    {
+      "rank": "7",
+      "name": "Minireel/HGhub",
+      "url": "https://github.com/Minireel/HGhub",
+      "stars": "14.7k",
+      "growth": "🔺365",
+      "description": "Plug-in media player",
+      "description_cn": "Plug-in media player"
+    },
+    {
       "rank": "8",
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": "9.3k",
-      "growth": "🔺211",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "description_cn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility"
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": "7.9k",
+      "growth": "🔺216",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "description_cn": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases"
     },
     {
       "rank": "9",
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": "8.2k",
-      "growth": "🔺186",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "description_cn": "Game-Anything: Play Games. Learn Anything"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars": "10.6k",
+      "growth": "🔺207",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
     },
     {
       "rank": "10",
-      "name": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "stars": "17.2k",
-      "growth": "🔺170",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars": "10.7k",
+      "growth": "🔺178",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
     }
   ],
-  "updated_at": "2026-12-18T23:26:19.459803"
+  "updated_at": "2026-12-19T04:29:15.291210"
 }
