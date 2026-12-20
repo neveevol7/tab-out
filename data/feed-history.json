@@ -80,6 +80,238 @@
     "title_cn": "Claude Managed Agents 的内置内存"
   },
   {
+    "url": "https://x.com/garrytan/status/2134507027468845080",
+    "type": "x",
+    "name": "Garry Tan",
+    "title": "The singularity happening private is a very bad thing \n\nhttps://t.co/YUhBUC3MOz",
+    "title_cn": "The singularity happening private is a very bad thing \n\nhttps://t.co/YUhBUC3MOz",
+    "date": "2026-12-20T04:31:47.000Z"
+  },
+  {
+    "url": "https://x.com/ryolu_/status/2134499860426732031",
+    "type": "x",
+    "name": "Ryo Lu",
+    "title": "play here, solo or with friends:\nhttps://t.co/8utjl19Zi0",
+    "title_cn": "play here, solo or with friends:\nhttps://t.co/8utjl19Zi0",
+    "date": "2026-12-20T04:03:18.000Z"
+  },
+  {
+    "url": "https://x.com/ryolu_/status/2134499713105920390",
+    "type": "x",
+    "name": "Ryo Lu",
+    "title": "you can now walk into my screensaver\n\n日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps\n\nall in your browser\nmade with gpt-6.3 astra\n\nhttps://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
+    "title_cn": "you can now walk into my screensaver\n\n日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps\n\nall in your browser\nmade with gpt-6.3 astra\n\nhttps://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
+    "date": "2026-12-20T04:02:43.000Z"
+  },
+  {
+    "url": "https://x.com/rauchg/status/2134495279487549595",
+    "type": "x",
+    "name": "Guillermo Rauch",
+    "title": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.\n\nVery thankful to the Vercel teams keeping the platform safe 24x7.\n\nRead on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a",
+    "title_cn": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.\n\nVery thankful to the Vercel teams keeping the platform safe 24x7.\n\nRead on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a",
+    "date": "2026-12-20T03:45:06.000Z"
+  },
+  {
+    "url": "https://x.com/levie/status/2134492217263935788",
+    "type": "x",
+    "name": "Aaron Levie",
+    "title": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference. \n\nWhen AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage. \n\nMaybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else. \n\nYou can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center. \n\nWhen you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.\n\nThe latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved. \n\nThis is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.",
+    "title_cn": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference. \n\nWhen AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage. \n\nMaybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else. \n\nYou can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center. \n\nWhen you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.\n\nThe latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved. \n\nThis is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.",
+    "date": "2026-12-20T03:32:56.000Z"
+  },
+  {
+    "url": "https://x.com/rauchg/status/2134489649657852221",
+    "type": "x",
+    "name": "Guillermo Rauch",
+    "title": "I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.\n\nTell me what you want to ship ↓ https://t.co/OM6VjcHMAw",
+    "title_cn": "I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.\n\nTell me what you want to ship ↓ https://t.co/OM6VjcHMAw",
+    "date": "2026-12-20T03:22:44.000Z"
+  },
+  {
+    "url": "https://x.com/garrytan/status/2134474546413744295",
+    "type": "x",
+    "name": "Garry Tan",
+    "title": "Imagine how awesome the world could be if founders and scientists could have Model 7 https://t.co/Q5fUpKI0uk",
+    "title_cn": "Imagine how awesome the world could be if founders and scientists could have Model 7 https://t.co/Q5fUpKI0uk",
+    "date": "2026-12-20T02:22:43.000Z"
+  },
+  {
+    "url": "https://x.com/nikunj/status/2134464306989441529",
+    "type": "x",
+    "name": "Nikunj Kothari",
+    "title": "What are some apps that you ONLY use on your phone?",
+    "title_cn": "What are some apps that you ONLY use on your phone?",
+    "date": "2026-12-20T01:42:01.000Z"
+  },
+  {
+    "url": "https://x.com/zarazhangrui/status/2134463806915101100",
+    "type": "x",
+    "name": "Zara Zhang",
+    "title": "This is the cutest app I’ve used in a while, so delightful 😍 https://t.co/aSzn01CaMf",
+    "title_cn": "This is the cutest app I’ve used in a while, so delightful 😍 https://t.co/aSzn01CaMf",
+    "date": "2026-12-20T01:40:02.000Z"
+  },
+  {
+    "url": "https://x.com/sama/status/2134459705598894566",
+    "type": "x",
+    "name": "Sam Altman",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
+    "title_cn": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
+    "date": "2026-12-20T01:23:44.000Z"
+  },
+  {
+    "url": "https://x.com/swyx/status/2134431836256469350",
+    "type": "x",
+    "name": "Swyx",
+    "title": "@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD",
+    "title_cn": "@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD",
+    "date": "2026-12-19T23:33:00.000Z"
+  },
+  {
+    "url": "https://x.com/trq212/status/2134421595569709102",
+    "type": "x",
+    "name": "Thariq",
+    "title": "all the really good vibecoded game content is on instagram and they don't say anything about AI or agents https://t.co/TWg4ODpeNE",
+    "title_cn": "all the really good vibecoded game content is on instagram and they don't say anything about AI or agents https://t.co/TWg4ODpeNE",
+    "date": "2026-12-19T22:52:18.000Z"
+  },
+  {
+    "url": "https://x.com/petergyang/status/2134413847683600843",
+    "type": "x",
+    "name": "Peter Yang",
+    "title": "Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD",
+    "title_cn": "Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD",
+    "date": "2026-12-19T22:21:31.000Z"
+  },
+  {
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "type": "x",
+    "name": "Thibault Sottiaux",
+    "title": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+    "title_cn": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+    "date": "2026-12-19T22:21:11.000Z"
+  },
+  {
+    "url": "https://x.com/petergyang/status/2134410824852873335",
+    "type": "x",
+    "name": "Peter Yang",
+    "title": "Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming. \n\nHope it won't take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw",
+    "title_cn": "Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming. \n\nHope it won't take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw",
+    "date": "2026-12-19T22:09:30.000Z"
+  },
+  {
+    "url": "https://x.com/sama/status/2134404866571399541",
+    "type": "x",
+    "name": "Sam Altman",
+    "title": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays! https://t.co/qskTUGHIY3",
+    "title_cn": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays! https://t.co/qskTUGHIY3",
+    "date": "2026-12-19T21:45:50.000Z"
+  },
+  {
+    "url": "https://x.com/thenanyu/status/2134403515871310011",
+    "type": "x",
+    "name": "Nan Yu",
+    "title": "We are gonna reinvent remote work from first principles https://t.co/Ja14r27B3d",
+    "title_cn": "We are gonna reinvent remote work from first principles https://t.co/Ja14r27B3d",
+    "date": "2026-12-19T21:40:28.000Z"
+  },
+  {
+    "url": "https://x.com/petergyang/status/2134399561766695339",
+    "type": "x",
+    "name": "Peter Yang",
+    "title": "lol it's the age of invention 😂 https://t.co/YW1egP5nPx",
+    "title_cn": "lol it's the age of invention 😂 https://t.co/YW1egP5nPx",
+    "date": "2026-12-19T21:24:45.000Z"
+  },
+  {
+    "url": "https://x.com/rauchg/status/2134396859146019225",
+    "type": "x",
+    "name": "Guillermo Rauch",
+    "title": "Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass. \n\nEverything you need to ship the most ambitious projects during the holidays 😁  https://t.co/OM6VjcHMAw",
+    "title_cn": "Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass. \n\nEverything you need to ship the most ambitious projects during the holidays 😁  https://t.co/OM6VjcHMAw",
+    "date": "2026-12-19T21:14:01.000Z"
+  },
+  {
+    "url": "https://x.com/trq212/status/2134383293135200449",
+    "type": "x",
+    "name": "Thariq",
+    "title": "one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord does and change the chat titles to only start with the first letter e.g. \"f...\"\n\nwhat do you guys think?",
+    "title_cn": "one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord does and change the chat titles to only start with the first letter e.g. \"f...\"\n\nwhat do you guys think?",
+    "date": "2026-12-19T20:20:06.000Z"
+  },
+  {
+    "url": "https://x.com/trq212/status/2134383291226787907",
+    "type": "x",
+    "name": "Thariq",
+    "title": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide https://t.co/JPjyVvcrI5 https://t.co/QxfQtv9378",
+    "title_cn": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide https://t.co/JPjyVvcrI5 https://t.co/QxfQtv9378",
+    "date": "2026-12-19T20:20:06.000Z"
+  },
+  {
+    "url": "https://x.com/zarazhangrui/status/2134347222343168054",
+    "type": "x",
+    "name": "Zara Zhang",
+    "title": "Highly recommend this as a weekend/holiday project! \n\nThe dots only connect looking backward https://t.co/U3rMJL36fh",
+    "title_cn": "Highly recommend this as a weekend/holiday project! \n\nThe dots only connect looking backward https://t.co/U3rMJL36fh",
+    "date": "2026-12-19T17:56:46.000Z"
+  },
+  {
+    "url": "https://x.com/swyx/status/2134336329618223613",
+    "type": "x",
+    "name": "Swyx",
+    "title": "https://t.co/Jlx1Lz0P5U",
+    "title_cn": "https://t.co/Jlx1Lz0P5U",
+    "date": "2026-12-19T17:13:29.000Z"
+  },
+  {
+    "url": "https://x.com/swyx/status/2134336007386583532",
+    "type": "x",
+    "name": "Swyx",
+    "title": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. \n\nbeen roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months",
+    "title_cn": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. \n\nbeen roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months",
+    "date": "2026-12-19T17:12:12.000Z"
+  },
+  {
+    "url": "https://x.com/danshipper/status/2134325134206833023",
+    "type": "x",
+    "name": "Dan Shipper",
+    "title": "this makes me quite angry\n\nmorally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same move also cements your commercial position \n\nthe only viable, consistent moral position here is to treat yourself with the same level of suspicion and controls as you do everyone else. or to, for example, allow verified developers to access the technology at the same level you do \n\nif you use the sum total of human knowledge to make a thing, you can’t keep that thing only for yourself and call it moral",
+    "title_cn": "this makes me quite angry\n\nmorally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same move also cements your commercial position \n\nthe only viable, consistent moral position here is to treat yourself with the same level of suspicion and controls as you do everyone else. or to, for example, allow verified developers to access the technology at the same level you do \n\nif you use the sum total of human knowledge to make a thing, you can’t keep that thing only for yourself and call it moral",
+    "date": "2026-12-19T16:29:00.000Z"
+  },
+  {
+    "url": "https://x.com/zarazhangrui/status/2134316320389026099",
+    "type": "x",
+    "name": "Zara Zhang",
+    "title": "This has been happening for at least a year\n\nBut the difference is that for software, people seem to enjoy the creation process more than the consumption. Not that any people actually consume software as content https://t.co/OTpwdUhHtl",
+    "title_cn": "This has been happening for at least a year\n\nBut the difference is that for software, people seem to enjoy the creation process more than the consumption. Not that any people actually consume software as content https://t.co/OTpwdUhHtl",
+    "date": "2026-12-19T15:53:59.000Z"
+  },
+  {
+    "url": "https://x.com/nikunj/status/2134288652058382737",
+    "type": "x",
+    "name": "Nikunj Kothari",
+    "title": "\"What are you so afraid of?\"\n\nI had originally joined the @CommunionIndia to spend some time with @vijayshekhar. But in his classic fashion, he thrust me on stage and rapid fire asked me a lot of heavy hitting questions primarily on AI, India's role, and how does one prepare for 2027. \n\nThere were two main threads to unspool in this discussion:\n\n1) A lot of fear of what AI will do and how do we take part of it: Time and again, the question kept coming up, how do we use AI? And time and again when I would probe if people have spent time with ChatGPT/Claude, they said they use it sparingly. There is so much fear in actually trying AI or asking AI itself to help you figure AI out. \n\nPart of it is ego, part of it is agency. But there's no better way to learn it then to use it a lot, and then asking it to keep going deeper. If you want to automate something, ask it. If you want an output to be better, show it. Stop treating it like a copilot and more as a supervisor. And keep pushing it to a point that its proactive. And leave your ego aside and stop being so afraid of it!!\n\n2) Parenting in the age of AI: Over lunch, I was prepared for a lot of questions for how to bring AI to the workplace. But instead, I was surprisingly asked about how does one prepare their kids. The audience was filled with parents who have kids from teenagers -> toddlers. Is college worth it? What should they learn? A budding senior (12th grade) came and asked what should see use AI for. \n\nI didn't have a lot of answers (since I only have kids <5), besides teaching them to love to learn and be curious. Might be a cop out, but I think that'll be the only thing left. And, then sit with the kids and learn things together. One parent had a great dinner ritual where they had to teach the family something and list the “questions” they asked ChatGPT that day. \n\nThe curious kids are doing incredible things with AI and will be alright. Just have them lean into their curiosity, increase their ambition and watch them fly. \n\nThanks @SandeepMall & crew for having me. It was fun to spend time with local entrepreneurs!",
+    "title_cn": "\"What are you so afraid of?\"\n\nI had originally joined the @CommunionIndia to spend some time with @vijayshekhar. But in his classic fashion, he thrust me on stage and rapid fire asked me a lot of heavy hitting questions primarily on AI, India's role, and how does one prepare for 2027. \n\nThere were two main threads to unspool in this discussion:\n\n1) A lot of fear of what AI will do and how do we take part of it: Time and again, the question kept coming up, how do we use AI? And time and again when I would probe if people have spent time with ChatGPT/Claude, they said they use it sparingly. There is so much fear in actually trying AI or asking AI itself to help you figure AI out. \n\nPart of it is ego, part of it is agency. But there's no better way to learn it then to use it a lot, and then asking it to keep going deeper. If you want to automate something, ask it. If you want an output to be better, show it. Stop treating it like a copilot and more as a supervisor. And keep pushing it to a point that its proactive. And leave your ego aside and stop being so afraid of it!!\n\n2) Parenting in the age of AI: Over lunch, I was prepared for a lot of questions for how to bring AI to the workplace. But instead, I was surprisingly asked about how does one prepare their kids. The audience was filled with parents who have kids from teenagers -> toddlers. Is college worth it? What should they learn? A budding senior (12th grade) came and asked what should see use AI for. \n\nI didn't have a lot of answers (since I only have kids <5), besides teaching them to love to learn and be curious. Might be a cop out, but I think that'll be the only thing left. And, then sit with the kids and learn things together. One parent had a great dinner ritual where they had to teach the family something and list the “questions” they asked ChatGPT that day. \n\nThe curious kids are doing incredible things with AI and will be alright. Just have them lean into their curiosity, increase their ambition and watch them fly. \n\nThanks @SandeepMall & crew for having me. It was fun to spend time with local entrepreneurs!",
+    "date": "2026-12-19T14:04:02.000Z"
+  },
+  {
+    "url": "https://x.com/levie/status/2134193749857042681",
+    "type": "x",
+    "name": "Aaron Levie",
+    "title": "The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. \n\nThe diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations. \n\nAlmost every enterprise right now is constrained in some form in how they can keep up with AI, adopt the latest best practices, reengineer their workflows with AI, implement and maintain evals, let alone consider adding agent swarms, deal with cyber issues, post train models, and on and on. \n\nThis comes up in nearly every enterprise conversation I have. Companies of all sizes are going to need a ton of support to go and drive this change in general. You have to understand the tech, where it’s going, how to implement it, and understand the processes and change management necessary to get it adopted.\n\nGenerationally opportunity right now for those starting companies to do this, and for the folks getting trained up on being able to do this work. Definitely the era of the FDE right now.",
+    "title_cn": "The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. \n\nThe diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations. \n\nAlmost every enterprise right now is constrained in some form in how they can keep up with AI, adopt the latest best practices, reengineer their workflows with AI, implement and maintain evals, let alone consider adding agent swarms, deal with cyber issues, post train models, and on and on. \n\nThis comes up in nearly every enterprise conversation I have. Companies of all sizes are going to need a ton of support to go and drive this change in general. You have to understand the tech, where it’s going, how to implement it, and understand the processes and change management necessary to get it adopted.\n\nGenerationally opportunity right now for those starting companies to do this, and for the folks getting trained up on being able to do this work. Definitely the era of the FDE right now.",
+    "date": "2026-12-19T07:46:56.000Z"
+  },
+  {
+    "url": "https://x.com/amasad/status/2134173987920113918",
+    "type": "x",
+    "name": "Amjad Masad",
+    "title": "Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.\n\nWhich is exciting, even if it’s gate-kept for now. https://t.co/NNMv3JMR7g",
+    "title_cn": "Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.\n\nWhich is exciting, even if it’s gate-kept for now. https://t.co/NNMv3JMR7g",
+    "date": "2026-12-19T06:28:24.000Z"
+  },
+  {
     "url": "https://x.com/amasad/status/2134167242871042178",
     "type": "x",
     "name": "Amjad Masad",
