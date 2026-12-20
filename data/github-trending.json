@@ -2,93 +2,93 @@
   "daily": [
     {
       "rank": "1",
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "stars": "5.6k",
-      "growth": "🔺976",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "stars": "19.6k",
+      "growth": "🔺12366",
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "2",
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "stars": "3.1k",
-      "growth": "🔺909",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
-      "description_cn": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS."
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "stars": "4.9k",
+      "growth": "🔺2687",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     },
     {
       "rank": "3",
-      "name": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": "4.6k",
-      "growth": "🔺885",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "stars": "3.9k",
+      "growth": "🔺1807",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "description_cn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     },
     {
       "rank": "4",
+      "name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "stars": "14.8k",
+      "growth": "🔺824",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "description_cn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
+    },
+    {
+      "rank": "5",
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "stars": "16.2k",
-      "growth": "🔺758",
+      "stars": "17k",
+      "growth": "🔺810",
       "description": "Open an app. You're in iOS.",
       "description_cn": "Open an app. You're in iOS."
     },
     {
-      "rank": "5",
-      "name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": "7.9k",
-      "growth": "🔺544",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "description_cn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-    },
-    {
       "rank": "6",
-      "name": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "stars": "16.3k",
-      "growth": "🔺385",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "description_cn": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": "3.9k",
+      "growth": "🔺792",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
+      "description_cn": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS."
     },
     {
       "rank": "7",
-      "name": "Minireel/HGhub",
-      "url": "https://github.com/Minireel/HGhub",
-      "stars": "14.7k",
-      "growth": "🔺365",
-      "description": "Plug-in media player",
-      "description_cn": "Plug-in media player"
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": "5.4k",
+      "growth": "🔺785",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
     },
     {
       "rank": "8",
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "stars": "7.9k",
-      "growth": "🔺216",
-      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-      "description_cn": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases"
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": "6.1k",
+      "growth": "🔺541",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
       "rank": "9",
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": "10.6k",
-      "growth": "🔺207",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+      "name": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "stars": "12.7k",
+      "growth": "🔺435",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "description_cn": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
     },
     {
       "rank": "10",
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars": "10.7k",
-      "growth": "🔺178",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+      "name": "Minireel/HGhub",
+      "url": "https://github.com/Minireel/HGhub",
+      "stars": "15k",
+      "growth": "🔺353",
+      "description": "Plug-in media player",
+      "description_cn": "Plug-in media player"
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
     }
   ],
-  "updated_at": "2026-12-19T20:59:40.634335"
+  "updated_at": "2026-12-20T00:34:54.353152"
 }
