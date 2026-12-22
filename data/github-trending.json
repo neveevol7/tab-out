@@ -2,93 +2,93 @@
   "daily": [
     {
       "rank": "1",
-      "name": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "stars": "19.6k",
-      "growth": "🔺12366",
-      "description": "No description available.",
-      "description_cn": ""
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "stars": "19.1k",
+      "growth": "🔺7239",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "description_cn": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     },
     {
       "rank": "2",
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": "4.9k",
-      "growth": "🔺2687",
+      "stars": "9.3k",
+      "growth": "🔺4431",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     },
     {
       "rank": "3",
-      "name": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "stars": "3.9k",
-      "growth": "🔺1807",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "description_cn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
-    },
-    {
-      "rank": "4",
       "name": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "stars": "14.8k",
-      "growth": "🔺824",
+      "stars": "17.1k",
+      "growth": "🔺2255",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "description_cn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
     },
     {
+      "rank": "4",
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "stars": "6.1k",
+      "growth": "🔺2190",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "description_cn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+    },
+    {
       "rank": "5",
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "stars": "17k",
-      "growth": "🔺810",
-      "description": "Open an app. You're in iOS.",
-      "description_cn": "Open an app. You're in iOS."
-    },
-    {
-      "rank": "6",
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "stars": "3.9k",
-      "growth": "🔺792",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
-      "description_cn": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS."
-    },
-    {
-      "rank": "7",
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": "5.4k",
-      "growth": "🔺785",
+      "stars": "7.1k",
+      "growth": "🔺1670",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
     },
     {
+      "rank": "6",
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": "4.8k",
+      "growth": "🔺1491",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "description_cn": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "rank": "7",
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": "18.2k",
+      "growth": "🔺1222",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "Open an app. You're in iOS."
+    },
+    {
       "rank": "8",
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": "4.9k",
+      "growth": "🔺991",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
+      "description_cn": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS."
+    },
+    {
+      "rank": "9",
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": "6.1k",
-      "growth": "🔺541",
+      "stars": "7k",
+      "growth": "🔺868",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
-      "rank": "9",
-      "name": "SnailSploit/Claude-Red",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "stars": "12.7k",
-      "growth": "🔺435",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "description_cn": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
-    },
-    {
       "rank": "10",
-      "name": "Minireel/HGhub",
-      "url": "https://github.com/Minireel/HGhub",
-      "stars": "15k",
-      "growth": "🔺353",
-      "description": "Plug-in media player",
-      "description_cn": "Plug-in media player"
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars": "11.5k",
+      "growth": "🔺622",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
     }
   ],
-  "updated_at": "2026-12-21T22:53:05.080667"
+  "updated_at": "2026-12-22T05:58:57.410362"
 }
