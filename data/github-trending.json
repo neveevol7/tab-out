@@ -2,37 +2,37 @@
   "daily": [
     {
       "rank": "1",
-      "name": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "stars": "19.1k",
-      "growth": "🔺7239",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "description_cn": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
-    },
-    {
-      "rank": "2",
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": "9.3k",
-      "growth": "🔺4431",
+      "stars": "10.5k",
+      "growth": "🔺1183",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     },
     {
+      "rank": "2",
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "stars": "3.3k",
+      "growth": "🔺686",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "description_cn": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"
+    },
+    {
       "rank": "3",
-      "name": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "stars": "17.1k",
-      "growth": "🔺2255",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "description_cn": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": "18.8k",
+      "growth": "🔺622",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "description_cn": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
     },
     {
       "rank": "4",
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "stars": "6.1k",
-      "growth": "🔺2190",
+      "stars": "6.7k",
+      "growth": "🔺595",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "description_cn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     },
@@ -40,55 +40,55 @@
       "rank": "5",
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": "7.1k",
-      "growth": "🔺1670",
+      "stars": "7.6k",
+      "growth": "🔺567",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
     },
     {
       "rank": "6",
-      "name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "stars": "4.8k",
-      "growth": "🔺1491",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "description_cn": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars": "12.1k",
+      "growth": "🔺545",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
     },
     {
       "rank": "7",
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "stars": "18.2k",
-      "growth": "🔺1222",
-      "description": "Open an app. You're in iOS.",
-      "description_cn": "Open an app. You're in iOS."
-    },
-    {
-      "rank": "8",
       "name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "stars": "4.9k",
-      "growth": "🔺991",
+      "stars": "5.3k",
+      "growth": "🔺418",
       "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
       "description_cn": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS."
     },
     {
-      "rank": "9",
+      "rank": "8",
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": "7k",
-      "growth": "🔺868",
+      "stars": "7.4k",
+      "growth": "🔺380",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
+      "rank": "9",
+      "name": "huamidev/GestaltX",
+      "url": "https://github.com/huamidev/GestaltX",
+      "stars": "10.3k",
+      "growth": "🔺269",
+      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "description_cn": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups."
+    },
+    {
       "rank": "10",
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars": "11.5k",
-      "growth": "🔺622",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": "5.1k",
+      "growth": "🔺263",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "description_cn": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
     }
   ],
-  "updated_at": "2026-12-22T20:16:20.300943"
+  "updated_at": "2026-12-23T01:59:57.923330"
 }
