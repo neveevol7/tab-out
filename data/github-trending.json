@@ -2,60 +2,24 @@
   "daily": [
     {
       "rank": "1",
-      "name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "stars": "9.3k",
-      "growth": "🔺2710",
-      "description": "A stupidly fast language for building anything.",
-      "description_cn": "A stupidly fast language for building anything."
-    },
-    {
-      "rank": "2",
-      "name": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": "11.2k",
-      "growth": "🔺781",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
-    },
-    {
-      "rank": "3",
-      "name": "huamidev/GestaltX",
-      "url": "https://github.com/huamidev/GestaltX",
-      "stars": "11k",
-      "growth": "🔺695",
-      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
-      "description_cn": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups."
-    },
-    {
-      "rank": "4",
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "stars": "4.1k",
-      "growth": "🔺668",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "description_cn": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
-    },
-    {
-      "rank": "5",
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars": "12.5k",
-      "growth": "🔺435",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
-    },
-    {
-      "rank": "6",
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": "7.8k",
-      "growth": "🔺431",
+      "stars": "8.5k",
+      "growth": "🔺652",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
-      "rank": "7",
+      "rank": "2",
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "stars": "4.5k",
+      "growth": "🔺410",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "description_cn": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+    },
+    {
+      "rank": "3",
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "stars": "3.8k",
@@ -64,31 +28,67 @@
       "description_cn": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
     },
     {
+      "rank": "4",
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "stars": "11.6k",
+      "growth": "🔺361",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
+    },
+    {
+      "rank": "5",
+      "name": "abue-ammar/tinycast",
+      "url": "https://github.com/abue-ammar/tinycast",
+      "stars": "11k",
+      "growth": "🔺360",
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "description_cn": "A native macOS launcher built for productivity. Fast, lightweight, and open source."
+    },
+    {
+      "rank": "6",
+      "name": "huamidev/GestaltX",
+      "url": "https://github.com/huamidev/GestaltX",
+      "stars": "11.4k",
+      "growth": "🔺332",
+      "description": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
+      "description_cn": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups."
+    },
+    {
+      "rank": "7",
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "stars": "10.7k",
+      "growth": "🔺324",
+      "description": "No description available.",
+      "description_cn": ""
+    },
+    {
       "rank": "8",
-      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "stars": "3.6k",
-      "growth": "🔺379",
-      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "description_cn": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars": "12.8k",
+      "growth": "🔺302",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
     },
     {
       "rank": "9",
-      "name": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "stars": "7.5k",
-      "growth": "🔺372",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "description_cn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": "6.1k",
+      "growth": "🔺300",
+      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows.",
+      "description_cn": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows."
     },
     {
       "rank": "10",
-      "name": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": "8k",
-      "growth": "🔺366",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "stars": "10.4k",
+      "growth": "🔺283",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "description_cn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility"
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
     }
   ],
-  "updated_at": "2026-12-25T23:46:23.269166"
+  "updated_at": "2026-12-26T05:08:16.871208"
 }
