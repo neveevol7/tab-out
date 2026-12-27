@@ -2,93 +2,93 @@
   "daily": [
     {
       "rank": "1",
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "stars": "8.5k",
-      "growth": "🔺652",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "stars": "5.8k",
+      "growth": "🔺3223",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "description_cn": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
       "rank": "2",
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "stars": "13.4k",
+      "growth": "🔺1902",
+      "description": "A stupidly fast language for building anything.",
+      "description_cn": "A stupidly fast language for building anything."
+    },
+    {
+      "rank": "3",
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "stars": "12k",
+      "growth": "🔺550",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "description_cn": "We're rebuilding and open-sourcing the world’s software from scratch."
+    },
+    {
+      "rank": "4",
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "stars": "4.3k",
+      "growth": "🔺457",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "description_cn": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies."
+    },
+    {
+      "rank": "5",
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": "6.5k",
+      "growth": "🔺418",
+      "description": "Native Rust alternative to OpenAI Skydive (",
+      "description_cn": "Native Rust alternative to OpenAI Skydive ("
+    },
+    {
+      "rank": "6",
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "stars": "4.5k",
-      "growth": "🔺410",
+      "stars": "4.9k",
+      "growth": "🔺386",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "description_cn": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
     },
     {
-      "rank": "3",
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "stars": "3.8k",
-      "growth": "🔺386",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "description_cn": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
-    },
-    {
-      "rank": "4",
-      "name": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": "11.6k",
-      "growth": "🔺361",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
-    },
-    {
-      "rank": "5",
-      "name": "abue-ammar/tinycast",
-      "url": "https://github.com/abue-ammar/tinycast",
-      "stars": "11k",
-      "growth": "🔺360",
-      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
-      "description_cn": "A native macOS launcher built for productivity. Fast, lightweight, and open source."
-    },
-    {
-      "rank": "6",
-      "name": "huamidev/GestaltX",
-      "url": "https://github.com/huamidev/GestaltX",
-      "stars": "11.4k",
-      "growth": "🔺332",
-      "description": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
-      "description_cn": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups."
-    },
-    {
       "rank": "7",
-      "name": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "stars": "10.7k",
-      "growth": "🔺324",
-      "description": "No description available.",
-      "description_cn": ""
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": "8.8k",
+      "growth": "🔺334",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
       "rank": "8",
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars": "12.8k",
-      "growth": "🔺302",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": "7.8k",
+      "growth": "🔺259",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description_cn": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
     },
     {
       "rank": "9",
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "stars": "6.1k",
-      "growth": "🔺300",
-      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows.",
-      "description_cn": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows."
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "stars": "8k",
+      "growth": "🔺257",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "description_cn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     },
     {
       "rank": "10",
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": "10.4k",
-      "growth": "🔺283",
-      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "description_cn": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility"
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "stars": "11.9k",
+      "growth": "🔺249",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     }
   ],
   "weekly": [
@@ -273,5 +273,5 @@
       "description_cn": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
     }
   ],
-  "updated_at": "2026-12-26T23:27:36.385924"
+  "updated_at": "2026-12-27T04:55:30.003566"
 }
