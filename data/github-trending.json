@@ -93,22 +93,13 @@
   ],
   "weekly": [
     {
-      "rank": "1",
-      "name": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "stars": "33.5k",
-      "growth": "🔺26247",
-      "description": "No description available.",
-      "description_cn": ""
-    },
-    {
       "rank": "2",
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "stars": "25.1k",
       "growth": "🔺13266",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "description_cn": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "3",
@@ -116,8 +107,8 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "stars": "11.9k",
       "growth": "🔺9692",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "description_cn": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "4",
@@ -125,8 +116,8 @@
       "url": "https://github.com/wrong-nebula/forma",
       "stars": "39.4k",
       "growth": "🔺7204",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "description_cn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "5",
@@ -134,8 +125,8 @@
       "url": "https://github.com/tiann/iDroid",
       "stars": "21.5k",
       "growth": "🔺5364",
-      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-      "description_cn": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "6",
@@ -143,8 +134,8 @@
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "stars": "8.1k",
       "growth": "🔺4355",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "7",
@@ -152,8 +143,8 @@
       "url": "https://github.com/azakhary/humanoit",
       "stars": "8k",
       "growth": "🔺4083",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "description_cn": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "8",
@@ -161,8 +152,8 @@
       "url": "https://github.com/lymvista/DeskDive",
       "stars": "6.5k",
       "growth": "🔺3381",
-      "description": "Native Rust alternative to OpenAI Skydive (",
-      "description_cn": "Native Rust alternative to OpenAI Skydive ("
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "9",
@@ -170,8 +161,8 @@
       "url": "https://github.com/sai2fast/zword",
       "stars": "6.7k",
       "growth": "🔺3377",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "description_cn": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "10",
@@ -179,99 +170,9 @@
       "url": "https://github.com/fursonek/smooth",
       "stars": "5.8k",
       "growth": "🔺3223",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "description_cn": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
-    },
-    {
-      "rank": "11",
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "stars": "25.4k",
-      "growth": "🔺3213",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "description_cn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
-    },
-    {
-      "rank": "12",
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "stars": "8.8k",
-      "growth": "🔺3206",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "description_cn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
-    },
-    {
-      "rank": "13",
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "stars": "4.9k",
-      "growth": "🔺2288",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "description_cn": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
-    },
-    {
-      "rank": "14",
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars": "12.9k",
-      "growth": "🔺2130",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "description_cn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
-    },
-    {
-      "rank": "15",
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "stars": "4.3k",
-      "growth": "🔺1905",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "description_cn": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies."
-    },
-    {
-      "rank": "16",
-      "name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "stars": "13.4k",
-      "growth": "🔺1902",
-      "description": "A stupidly fast language for building anything.",
-      "description_cn": "A stupidly fast language for building anything."
-    },
-    {
-      "rank": "17",
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "stars": "27.9k",
-      "growth": "🔺1533",
-      "description": "Cursor plugin specification and official plugins",
-      "description_cn": "Cursor plugin specification and official plugins"
-    },
-    {
-      "rank": "18",
-      "name": "huamidev/GestaltX",
-      "url": "https://github.com/huamidev/GestaltX",
-      "stars": "11.5k",
-      "growth": "🔺1473",
-      "description": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
-      "description_cn": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups."
-    },
-    {
-      "rank": "19",
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "stars": "27.3k",
-      "growth": "🔺1469",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "description_cn": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-    },
-    {
-      "rank": "20",
-      "name": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "stars": "24.1k",
-      "growth": "🔺1468",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "description_cn": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+      "description": "No description available.",
+      "description_cn": ""
     }
   ],
-  "updated_at": "2026-12-28T05:24:58.388392"
+  "updated_at": "2026-12-28T15:54:04.952719"
 }
