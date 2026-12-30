@@ -2,93 +2,93 @@
   "daily": [
     {
       "rank": "1",
-      "name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "stars": "19.5k",
-      "growth": "🔺6151",
-      "description": "A stupidly fast language for building anything.",
-      "description_cn": "A stupidly fast language for building anything."
-    },
-    {
-      "rank": "2",
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": "10.4k",
-      "growth": "🔺4665",
+      "stars": "11.9k",
+      "growth": "🔺1434",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "description_cn": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
-      "rank": "3",
+      "rank": "2",
       "name": "HeyPuter/everything",
       "url": "https://github.com/HeyPuter/everything",
-      "stars": "16k",
-      "growth": "🔺4065",
+      "stars": "17.1k",
+      "growth": "🔺1114",
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "description_cn": "We're rebuilding and open-sourcing the world’s software from scratch."
     },
     {
-      "rank": "4",
+      "rank": "3",
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": "5.6k",
-      "growth": "🔺2826",
+      "stars": "6.7k",
+      "growth": "🔺1078",
       "description": "A code-first film studio written in Blood",
       "description_cn": "A code-first film studio written in Blood"
+    },
+    {
+      "rank": "4",
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": "3.5k",
+      "growth": "🔺856",
+      "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "description_cn": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/"
     },
     {
       "rank": "5",
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": "4.1k",
-      "growth": "🔺2128",
+      "stars": "4.8k",
+      "growth": "🔺707",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "description_cn": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
     },
     {
       "rank": "6",
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "stars": "3.1k",
+      "growth": "🔺627",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "description_cn": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+    },
+    {
+      "rank": "7",
       "name": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
-      "stars": "8.7k",
-      "growth": "🔺1905",
+      "stars": "9.4k",
+      "growth": "🔺624",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "description_cn": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
     },
     {
-      "rank": "7",
+      "rank": "8",
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": "13.9k",
-      "growth": "🔺1865",
+      "stars": "14.3k",
+      "growth": "🔺415",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
     },
     {
-      "rank": "8",
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "stars": "7.6k",
-      "growth": "🔺1545",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "description_cn": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-    },
-    {
       "rank": "9",
-      "name": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "stars": "12.7k",
-      "growth": "🔺1360",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "description_cn": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "stars": "6.4k",
+      "growth": "🔺379",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "description_cn": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
     },
     {
       "rank": "10",
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "stars": "6k",
-      "growth": "🔺1043",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "description_cn": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": "8k",
+      "growth": "🔺379",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "description_cn": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     }
   ],
   "weekly": [
@@ -174,5 +174,5 @@
       "description_cn": ""
     }
   ],
-  "updated_at": "2026-12-29T23:15:03.758008"
+  "updated_at": "2026-12-30T05:34:11.326554"
 }
