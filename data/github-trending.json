@@ -2,93 +2,93 @@
   "daily": [
     {
       "rank": "1",
-      "name": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "stars": "18.7k",
-      "growth": "🔺1587",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "description_cn": "We're rebuilding and open-sourcing the world’s software from scratch."
-    },
-    {
-      "rank": "2",
-      "name": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "stars": "3.5k",
-      "growth": "🔺1324",
-      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "description_cn": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
-    },
-    {
-      "rank": "3",
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": "13.1k",
-      "growth": "🔺1198",
+      "stars": "15.2k",
+      "growth": "🔺2112",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "description_cn": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
-      "rank": "4",
+      "rank": "2",
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": "3.2k",
-      "growth": "🔺868",
+      "stars": "5.1k",
+      "growth": "🔺1868",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "description_cn": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
-      "rank": "5",
+      "rank": "3",
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": "5.2k",
+      "growth": "🔺1702",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "description_cn": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+    },
+    {
+      "rank": "4",
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": "7.6k",
-      "growth": "🔺854",
+      "stars": "9k",
+      "growth": "🔺1386",
       "description": "A code-first film studio written in Blood",
       "description_cn": "A code-first film studio written in Blood"
     },
     {
+      "rank": "5",
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "stars": "5.1k",
+      "growth": "🔺1268",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "description_cn": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+    },
+    {
       "rank": "6",
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "stars": "19.6k",
+      "growth": "🔺849",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "description_cn": "We're rebuilding and open-sourcing the world’s software from scratch."
+    },
+    {
+      "rank": "7",
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": "5.4k",
-      "growth": "🔺594",
+      "stars": "6.3k",
+      "growth": "🔺829",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "description_cn": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
     },
     {
-      "rank": "7",
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "stars": "5.2k",
-      "growth": "🔺356",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "description_cn": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies."
-    },
-    {
       "rank": "8",
-      "name": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "stars": "13.3k",
-      "growth": "🔺296",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "description_cn": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": "9.2k",
+      "growth": "🔺740",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "description_cn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
     },
     {
       "rank": "9",
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": "14.6k",
-      "growth": "🔺277",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "description_cn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "stars": "3.1k",
+      "growth": "🔺673",
+      "description": "No description available.",
+      "description_cn": ""
     },
     {
       "rank": "10",
-      "name": "LiteLoaderCC/LiteloaderCC",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "stars": "3.3k",
-      "growth": "🔺271",
-      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "description_cn": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+      "name": "cloudflare/computer",
+      "url": "https://github.com/cloudflare/computer",
+      "stars": "10.7k",
+      "growth": "🔺653",
+      "description": "Give your agent a computer 👾",
+      "description_cn": "Give your agent a computer 👾"
     }
   ],
   "weekly": [
@@ -174,5 +174,5 @@
       "description_cn": ""
     }
   ],
-  "updated_at": "2027-01-01T23:28:29.641264"
+  "updated_at": "2027-01-02T05:25:27.591754"
 }
